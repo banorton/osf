@@ -6,6 +6,11 @@ OSF is a scriptable MATLAB toolbox for building and simulating Fourier-optical s
 
 ## What it could do
 
+### Scan a field along its path
+Double-slit interference. Left: row-averaged intensity over propagation distance. Right: field amplitude at the detector.
+
+<img src="docs/images/double_slit.png" alt="Double-slit interference pattern forming over distance, and the resulting fringes" width="800">
+
 ### Image through a 4f system
 A USAF target propagated through a 4f system, with the detector moved past the image plane to show defocus.
 
@@ -15,11 +20,6 @@ A USAF target propagated through a 4f system, with the detector moved past the i
 A ray diagram generated automatically from the 4f system above.
 
 <img src="docs/images/ray_diagram_4f.png" alt="Ray diagram of a 4f system with two lenses" width="600">
-
-### Scan a field along its path
-Double-slit interference. Left: row-averaged intensity over propagation distance. Right: field amplitude at the detector.
-
-<img src="docs/images/double_slit.png" alt="Double-slit interference pattern forming over distance, and the resulting fringes" width="800">
 
 ### Build systems in a GUI
 <img src="docs/images/gui.png" alt="OSF app showing a two-lens system and its settings" width="700">
