@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/logo.png" alt="Optical Simulation Framework logo" width="350"></p>
+# Optical Simulation Framework (OSF)
 
 > **This project is no longer maintained.** It stays up as a record of what it could do. Issues and pull requests won't be reviewed.
 
